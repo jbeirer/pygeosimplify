@@ -4058,14 +4058,14 @@ files = [
 
 [[package]]
 name = "uproot"
-version = "5.7.8"
+version = "5.7.9"
 description = "ROOT I/O in pure Python and NumPy."
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "uproot-5.7.8-py3-none-any.whl", hash = "sha256:fd02b8b06a064032c18db456fe4b9ef9226c44362b47dee791148b9c3b5ea078"},
-    {file = "uproot-5.7.8.tar.gz", hash = "sha256:773572233b7bc58b62e90678d28fc4a42ddca4675146afec0c7a182e0107d168"},
+    {file = "uproot-5.7.9-py3-none-any.whl", hash = "sha256:26980a48cf60844cc35cc7ed749e097b4a53268b572fd17ae2e2e9668016e434"},
+    {file = "uproot-5.7.9.tar.gz", hash = "sha256:8da40eb74b3d6b5bbd22b2c17f96ed94c0e1241f57991c6f941954032beeec6e"},
 ]
 
 [package.dependencies]
