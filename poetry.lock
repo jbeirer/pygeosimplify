@@ -4086,7 +4086,7 @@ version = "2.8.1"
 description = "HTTP library with thread-safe connection pooling, file post, and more."
 optional = false
 python-versions = ">=3.10"
-groups = ["dev", "docs"]
+groups = ["docs"]
 files = [
     {file = "urllib3-2.8.1-py3-none-any.whl", hash = "sha256:12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435"},
     {file = "urllib3-2.8.1.tar.gz", hash = "sha256:e7d3300530d62cdca7358781619e2d9ec169098e948ec0a2c5bef45b652f6b95"},
@@ -4120,49 +4120,49 @@ typing-extensions = {version = ">=4.16", markers = "python_version < \"3.11\""}
 
 [[package]]
 name = "vtk"
-version = "9.7.2"
+version = "9.7.3"
 description = "VTK is an open-source toolkit for 3D computer graphics, image processing, and visualization"
 optional = false
 python-versions = "*"
 groups = ["main"]
 files = [
-    {file = "vtk-9.7.2-cp310-cp310-macosx_10_15_x86_64.whl", hash = "sha256:53d611d109afc5fb37cfddd92bc7f95d3b05a7653eba5287da95ca2032d664f0"},
-    {file = "vtk-9.7.2-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:b26738cf943a3cda1b49e34d65ac94ce04e54cac74d3fb8cedfdec8f63bf790f"},
-    {file = "vtk-9.7.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:4328759e9e9f6f7e8fa6aae90319a8a17eae2ae37d8a87289a4e84c56cf652e8"},
-    {file = "vtk-9.7.2-cp310-cp310-manylinux_2_28_aarch64.whl", hash = "sha256:883056f3d480eb1502389013d8445447d4fe737aba45677a67c44fa9ac8522be"},
-    {file = "vtk-9.7.2-cp310-cp310-win_amd64.whl", hash = "sha256:b6a82b5eb8292a9427df7002daf0773ceacf9e776c6ba05267cf62bb62760238"},
-    {file = "vtk-9.7.2-cp311-cp311-macosx_10_15_x86_64.whl", hash = "sha256:0b7c62860c840f31dabbb5c0e57ca251d1526c27e3e55175d027993ec1aff513"},
-    {file = "vtk-9.7.2-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:3684b2974e19d3d3e582fe4f4ceaf07733475377fdf27fc78a1f824957baa621"},
-    {file = "vtk-9.7.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:44a82736a303fa6a157d412b8e09abac87cdc64193e135bbf80831d41955075d"},
-    {file = "vtk-9.7.2-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:37c6d0faa1bf89c6beab21b8b5745dd783b85f83e54b0e20d6261f3147fc7454"},
-    {file = "vtk-9.7.2-cp311-cp311-win_amd64.whl", hash = "sha256:eb9362c228bc6347c302301b486ff185a5fba5947f6e23fc76f776136f361885"},
-    {file = "vtk-9.7.2-cp312-cp312-macosx_10_15_x86_64.whl", hash = "sha256:d907a521bd611069e5cd205355184fd3e46e9d1c37e4c2d2b62db12e9711d800"},
-    {file = "vtk-9.7.2-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:8d7da1779e3e6f3bf49cecbef97f1d4aa33a3f1a222e5f5a9b2e38bfe5a5e560"},
-    {file = "vtk-9.7.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:2a68d4c3fe9bc710cb27f59f32a1ed3aba6e1993a1f35fa9b8e0096f3e7c48b5"},
-    {file = "vtk-9.7.2-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:6bbd68b84ac59cf155c68ba59347cb92038f680b394fc069e7b8542016feb0f0"},
-    {file = "vtk-9.7.2-cp312-cp312-win_amd64.whl", hash = "sha256:f775824c19dd8abf243e666dc78f57a63a025ca1b37426b16d545822f6b83518"},
-    {file = "vtk-9.7.2-cp313-cp313-macosx_10_15_x86_64.whl", hash = "sha256:7e63af5118db0875492681cd3b647ae3284cde45635b02375a3147774c0947db"},
-    {file = "vtk-9.7.2-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:b794ab0bf566521b7b20f05007b2fe8a05125ff1199f954d3a39412105f6de3e"},
-    {file = "vtk-9.7.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:706b3a457844f348d22333191711fb799023cf2e4d02748396f6218b0210bd1b"},
-    {file = "vtk-9.7.2-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:76b1ee144ed00a2eb691f811ee9be034aef28e5e4d8b52d4758439cce050c71b"},
-    {file = "vtk-9.7.2-cp313-cp313-win_amd64.whl", hash = "sha256:6e5b3b8aa24fc09f5e7bc981fb7ef7858f860d169f7182c8d5eb272863b9009f"},
-    {file = "vtk-9.7.2-cp314-cp314-macosx_10_15_x86_64.whl", hash = "sha256:f1aa9705c07ecb80ee5e1c30810ed3a3c88ffe33577fbe1ef6ba28eeed24fb5b"},
-    {file = "vtk-9.7.2-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:135664d0d4dfd140fc5df2d1a8a949f5c0abf1c8d83822013f5d86bb938f9ac5"},
-    {file = "vtk-9.7.2-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:8a762b8d6a711f1e8c9c58f319efc3aa3d7d4f97902e0045f1a4ccf2849e9345"},
-    {file = "vtk-9.7.2-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:df103b630d300895e66b8c498196c843943b37cccc9317049326a5f79b7aaa86"},
-    {file = "vtk-9.7.2-cp314-cp314-win_amd64.whl", hash = "sha256:38bda6a2034aaea9bf8d413148bd4941dd2e52629ad2ee69110f9455ca75ce87"},
-    {file = "vtk-9.7.2-cp314-cp314t-macosx_10_15_x86_64.whl", hash = "sha256:22871e6aa88706d23eb9da0a6da4f89d054ebbc27bee24b7e50228512cc1ea2c"},
-    {file = "vtk-9.7.2-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:c24b39e8c7a470a3a27588605bb1f7e12318b848df63d207164fc2ad3e25a37a"},
-    {file = "vtk-9.7.2-cp314-cp314t-manylinux_2_28_aarch64.whl", hash = "sha256:862e052d62a42aa97e1b0d3b8fe4a9b95a18136ea909d5112e102c90133d83ab"},
-    {file = "vtk-9.7.2-cp314-cp314t-win_amd64.whl", hash = "sha256:1249996567497327c9c614ada34273405a97a0717e92e3a61fcdb8bdc4cb7a0d"},
-    {file = "vtk-9.7.2-cp315-cp315-macosx_10_15_x86_64.whl", hash = "sha256:40b2dc090ed36961f97cce9161fbf251231380148bde2c98d0325696d7aea884"},
-    {file = "vtk-9.7.2-cp315-cp315-macosx_11_0_arm64.whl", hash = "sha256:c6ccc66a5e82397741d4853d111fd08138f1058781d24abec327e82e8a5ab535"},
-    {file = "vtk-9.7.2-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:bbca763380132652029cfa9898a66db9da3d50c8ba1260ecf43bcb5421aa2e09"},
-    {file = "vtk-9.7.2-cp315-cp315-manylinux_2_28_aarch64.whl", hash = "sha256:f4452d47b842bd786e0c102eb0b521f98e5463f5df3d377cdf977d26661504f8"},
-    {file = "vtk-9.7.2-cp315-cp315-win_amd64.whl", hash = "sha256:6256f7ddcef3747fa31f83afbf3596d46c675d5847a63596950098c2f666189d"},
-    {file = "vtk-9.7.2-cp315-cp315t-macosx_10_15_x86_64.whl", hash = "sha256:2ba8292644e448d51f3b485d9f9fe6188ef828d188b5b38decd0bd15257886b7"},
-    {file = "vtk-9.7.2-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:631e2d81cf6bba6243a5641c30f7b2bc0091983fe9970a2a8b6e89008d2fe33f"},
-    {file = "vtk-9.7.2-cp315-cp315t-manylinux_2_28_aarch64.whl", hash = "sha256:91a3f6347ceca2b8c143632c09b24d04da6a861b5d8abd702e8999411e7d1ec0"},
+    {file = "vtk-9.7.3-cp310-cp310-macosx_10_15_x86_64.whl", hash = "sha256:b0f072a4f6b9fa3d246583d047af112602ac2998b1c78ea6a3bf14fc287f4d5f"},
+    {file = "vtk-9.7.3-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:67fd99acd2497e9aa9bc1087c051c15054cfc6593c75ecc49c278058ae2c2bab"},
+    {file = "vtk-9.7.3-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:8ba35cff849427ed2b24d282077f6c9522f9dc8ecf7eb97ef17897d9a0fc8025"},
+    {file = "vtk-9.7.3-cp310-cp310-manylinux_2_28_aarch64.whl", hash = "sha256:261dcd92c7e13901f06d1361a6376d685d163176bc2e32e54dfb6ce1eb63ab09"},
+    {file = "vtk-9.7.3-cp310-cp310-win_amd64.whl", hash = "sha256:12ee0b1c1c1aadb4959427cd993cb1428bd0b948a101cbb93100d6466c299620"},
+    {file = "vtk-9.7.3-cp311-cp311-macosx_10_15_x86_64.whl", hash = "sha256:609387986ffe0ad02973a38183bdbbb3d44ae13360f0388eb151b75b1ca668cb"},
+    {file = "vtk-9.7.3-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:00ab2fd34b241628a39a030ece3d9e5dc883bf59970e595ba10ccbbb35e9813f"},
+    {file = "vtk-9.7.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:5aaf6ce856796941de2f844511fe72b67e9cc5c46cff0b900693afe8c170998e"},
+    {file = "vtk-9.7.3-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:54b13b9e77c8b7df492647706076e38e8dbd8e904142ebfc07135aaa3773478e"},
+    {file = "vtk-9.7.3-cp311-cp311-win_amd64.whl", hash = "sha256:aaaa15b7999440fae16db9756d132c7cd0eb5cfa8dfdccc239e9d1169c4b8452"},
+    {file = "vtk-9.7.3-cp312-cp312-macosx_10_15_x86_64.whl", hash = "sha256:8df1b3f94ff91a5a2739f4db67158f9398f96116c961d0d7bb69e94393d1fd8c"},
+    {file = "vtk-9.7.3-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:a74f7e7fd813b1f62b3ad2988beefa5a92ac48ea44dd602cc90807085967d114"},
+    {file = "vtk-9.7.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:511d46f219b9a511e4d14a8218a228ce1a5bd5c76688c02b00b9d0da4d8b5696"},
+    {file = "vtk-9.7.3-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:0abeac40a8d4cbe5b385aebe63c13907a444180e1d7fcad476d81107ce0d81ca"},
+    {file = "vtk-9.7.3-cp312-cp312-win_amd64.whl", hash = "sha256:e643c646859d7f6737f21a07c8bb3bf4da1ce1005573a4dc5a0f18b4e95f7817"},
+    {file = "vtk-9.7.3-cp313-cp313-macosx_10_15_x86_64.whl", hash = "sha256:0688dc2a99dac618f04f8475bc7b56f614c6fdabf9e0cabcb92c4e4a9af0aa87"},
+    {file = "vtk-9.7.3-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:80d70096b7bae9505d156627c970796e73aa49c1957a1d63158867287d43e888"},
+    {file = "vtk-9.7.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:7fa74c17eea63edf555e0f2f8d1c2419d306827abaee01ed4c23198abb10628e"},
+    {file = "vtk-9.7.3-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:d3e991e3f6f374bbfe237c17ffce3fbc212b011bf69d3bb65b63db3367b36788"},
+    {file = "vtk-9.7.3-cp313-cp313-win_amd64.whl", hash = "sha256:029779cccdfdda55281c5829f0466533f3aa368c6f73d9440ce1ce8c8351401e"},
+    {file = "vtk-9.7.3-cp314-cp314-macosx_10_15_x86_64.whl", hash = "sha256:e812368d8aeeb6062b377965aa5f7f3d1e757de5f1ddfd32cafcba88854a015c"},
+    {file = "vtk-9.7.3-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:11f160332d25a80a52f22012d122d9a909cdf5a16edccb3aa16f5ba772ee9430"},
+    {file = "vtk-9.7.3-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:57bdef0994c816af693e74f57e308c5698f13fb37ae4e3c69c4df67480799c9b"},
+    {file = "vtk-9.7.3-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:9ea9d89d7908a0883515a804441a539ff61d83394d8f10aec6e632e38d2aad5d"},
+    {file = "vtk-9.7.3-cp314-cp314-win_amd64.whl", hash = "sha256:ac4c879e8a9193d2a4d4789fe06c69d73224ae0606adb8a3e0c06a68215a8f08"},
+    {file = "vtk-9.7.3-cp314-cp314t-macosx_10_15_x86_64.whl", hash = "sha256:dc54f862ca8d33fb797811958a0d98dde81929c9139b3a3fa974b53eff62068b"},
+    {file = "vtk-9.7.3-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:5596b45685fc863a897a6cd073ecfac9f99c87c0e77b0ffbf55353f26c23479f"},
+    {file = "vtk-9.7.3-cp314-cp314t-manylinux_2_28_aarch64.whl", hash = "sha256:6c6966574a59d6eb87583729ee33526cef5f71a8c05dc979d6ad2e93aa872292"},
+    {file = "vtk-9.7.3-cp314-cp314t-win_amd64.whl", hash = "sha256:a26d11b37dab9717d75505a86179f5eb8c370bd83db5774a3b46ab4a6046c40b"},
+    {file = "vtk-9.7.3-cp315-cp315-macosx_10_15_x86_64.whl", hash = "sha256:f50f1b99e045f83768037a45834d414879dc17acd56a559ad2c285661c3e156c"},
+    {file = "vtk-9.7.3-cp315-cp315-macosx_11_0_arm64.whl", hash = "sha256:6c464b30a270e64076c2348e3ce21322cf43a8188821afb0d68f925a70de2a15"},
+    {file = "vtk-9.7.3-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:4b941f25dc0c1015ed5b86a665cdc71d4da0a534e2da999849680bdc42461419"},
+    {file = "vtk-9.7.3-cp315-cp315-manylinux_2_28_aarch64.whl", hash = "sha256:d3b26a9be65450010a5879916ec86875662f3f9bb389e85e1780793db1e44568"},
+    {file = "vtk-9.7.3-cp315-cp315-win_amd64.whl", hash = "sha256:df3956887a14ffd82aec18c9bb6382a4a314bfc7a6a83aa349b741409547aba8"},
+    {file = "vtk-9.7.3-cp315-cp315t-macosx_10_15_x86_64.whl", hash = "sha256:ce1b0b8b35a5bb0b806c02bc953e301537f51a069e312dea875116e33457f375"},
+    {file = "vtk-9.7.3-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:ca9cba08726ef4ded0abd51604d857461e56968dfcb572213bbd5ca0f886dbc1"},
+    {file = "vtk-9.7.3-cp315-cp315t-manylinux_2_28_aarch64.whl", hash = "sha256:7602d55637f6c77e12fa933713673a59a5c35ebf9b0cb49e3b0584989ad27a40"},
 ]
 
 [package.dependencies]
